@@ -1,0 +1,1 @@
+Despite the number of voxels, the simulation is able to run so fast because the algorithms utilize _parallelization_.
